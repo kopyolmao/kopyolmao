@@ -66,7 +66,3 @@ An Android application distributed through signed APK releases. The source repos
 
 - Portfolio: [canvasmod.pages.dev](https://canvasmod.pages.dev)
 - GitHub: [@kopyolmao](https://github.com/kopyolmao)
-
----
-
-<sub>Based in Cebu, Philippines.</sub>

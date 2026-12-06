@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=13,26,30&height=120&section=header&animation=twinkling&fontColor=fff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=13,26,30&height=140&section=header&animation=twinkling&fontColor=fff" width="100%" />
 
-# KOPYO
+# Kopyo
 
-### Full-Stack Developer
+### Full-Stack Developer · Android Engineer · Protocol Tinkerer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=9999&color=7AE2CF&center=true&vCenter=true&width=800&height=60&lines=Building+practical+web+applications;Android+tools+that+solve+real+problems;Developer-facing+software+with+clean+architecture" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1500&color=7AE2CF&center=true&vCenter=true&width=900&height=50&lines=Building+practical+web+applications;Android+tools+that+solve+real+problems;Developer-facing+software+with+clean+architecture;Sometimes+I+write+protocols+for+fun" alt="Typing" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-canvasmod.pages.dev-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://canvasmod.pages.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-canvasmod.pages.dev-7AE2CF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://canvasmod.pages.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-@kopyolmao-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kopyolmao)
-[![Profile Views](https://komarev.com/ghpvc/?username=kopyolmao&style=for-the-badge&color=ff5555&labelColor=000000)](https://github.com/kopyolmao)
+[![Profile Views](https://komarev.com/ghpvc/?username=kopyolmao&style=for-the-badge&color=7AE2CF&labelColor=0D1117)](https://github.com/kopyolmao)
 
 <br/>
 
@@ -33,13 +33,14 @@
 
 ## 🎯 About
 
-I design and maintain robust software across web and Android platforms, prioritizing **clean architecture**, **reliable integrations**, and solutions to specific operational challenges.
+I design and maintain robust software across web and Android platforms — prioritizing **clean architecture**, **reliable integrations**, and solutions to specific operational challenges.
 
-### Core Competencies
-- **Web Development** — PHP, CodeIgniter 4, MySQL/MariaDB, REST APIs, RBAC
-- **Mobile Engineering** — Kotlin, Java, Android SDK, VpnService, AI-assisted tooling
-- **Systems & Protocol** — Python, C, Network Protocol Analysis, Automation
-- **Integrations** — PayMongo, Gmail/Google APIs, Service Workflows
+| Area | Stack |
+| :--- | :--- |
+| **Web** | PHP · CodeIgniter 4 · MySQL / MariaDB · REST APIs · RBAC |
+| **Mobile** | Kotlin · Java · Android SDK · VpnService · AI-assisted tooling |
+| **Systems** | Python · C · Network Protocol Analysis · Automation |
+| **Integrations** | PayMongo · Gmail / Google APIs · Service Workflows |
 
 ---
 
@@ -47,8 +48,12 @@ I design and maintain robust software across web and Android platforms, prioriti
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kopyolmao&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=FF0000&text_color=FFFFFF" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kopyolmao&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0000&text_color=FFFFFF" alt="Top Languages" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=kopyolmao&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=7AE2CF&icon_color=7AE2CF&text_color=FFFFFF" alt="GitHub Stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kopyolmao&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AE2CF&text_color=FFFFFF" alt="Top Languages" width="48%" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=kopyolmao&hide_border=true&background=0D1117&ring=7AE2CF&fire=7AE2CF&currStreakLabel=7AE2CF&sideLabels=FFFFFF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" width="60%" />
 
 </div>
 
@@ -66,122 +71,68 @@ I design and maintain robust software across web and Android platforms, prioriti
 
 ---
 
-## 🎵 Now Playing
-
-<div align="center">
-
-<img src="https://spotify-github-profile.vercel.app/api?username=YOUR_SPOTIFY_ID" alt="Spotify Now Playing" width="400" />
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<table>
-  <tr>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" height="40" width="40" alt="PHP" />
-      <br/>PHP
-    </td>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="40" width="40" alt="JavaScript" />
-      <br/>JavaScript
-    </td>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="40" width="40" alt="Python" />
-      <br/>Python
-    </td>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="40" width="40" alt="Java" />
-      <br/>Java
-    </td>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="40" width="40" alt="Kotlin" />
-      <br/>Kotlin
-    </td>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" height="40" width="40" alt="C" />
-      <br/>C
-    </td>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" height="40" width="40" alt="MySQL" />
-      <br/>MySQL
-    </td>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="40" width="40" alt="Docker" />
-      <br/>Docker
-    </td>
-    <td align="center" width="10%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" height="40" width="40" alt="Linux" />
-      <br/>Linux
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🚀 Featured Projects
 
 ### 1. Salon Reservation & Management System
-**Full-Stack Web Application**
+> **Full-stack web app** · `PHP` · `CodeIgniter 4` · `MySQL` · `PayMongo`
 
-- **Overview:** A comprehensive CodeIgniter 4 solution for salon scheduling and operations.
-- **Key Features:**
-  - Role-based staff access and skill-aware appointment booking
-  - Time-off management workflows
-  - PayMongo deposits and refunds
-  - Transactional email via Gmail API
-- **Stack:** `PHP` · `CodeIgniter 4` · `MySQL` · `PayMongo`
-- **[View Repository →](https://github.com/kopyolmao/Salon-Reservation-System)**
+A comprehensive CodeIgniter 4 solution for salon scheduling and operations.
+
+- Role-based staff access with skill-aware appointment booking
+- Time-off management workflows
+- PayMongo deposits and refunds
+- Transactional email via Gmail API
+
+**[View Repository →](https://github.com/kopyolmao/Salon-Reservation-System)**
 
 ### 2. SkyCode
-**Android IDE & AI Assistant**
+> **Android IDE & AI assistant** · `Kotlin` · `Android` · `OpenCode`
 
-- **Overview:** An Android IDE fork of CodeAssist integrating **OpenCode** as an in-app AI coding agent.
-- **Key Features:**
-  - Kotlin/Java editing with Compose previews
-  - On-device APK builds
-  - AI-assisted development workflows
-- **Stack:** `Kotlin` · `Android` · `OpenCode`
-- **[View Repository →](https://github.com/kopyolmao/skycode)**
+An Android IDE fork of CodeAssist integrating **OpenCode** as an in-app AI coding agent.
+
+- Kotlin / Java editing with Compose previews
+- On-device APK builds
+- AI-assisted development workflows
+
+**[View Repository →](https://github.com/kopyolmao/skycode)**
 
 ### 3. Clumsy
-**Network Simulation Tool**
+> **Network simulation tool** · `Kotlin` · `Android` · `VpnService`
 
-- **Overview:** An Android port of Clumsy for simulating adverse network conditions on-device.
-- **Key Features:**
-  - Floating control interface
-  - VPN-based packet loss, lag, throttling, reordering, duplication, tampering
-- **Stack:** `Kotlin` · `Android` · `VpnService`
-- **[View Repository →](https://github.com/kopyolmao/Clumsy)**
+An Android port of Clumsy for simulating adverse network conditions on-device.
+
+- Floating control interface
+- VPN-based packet loss, lag, throttling, reordering, duplication, and tampering
+
+**[View Repository →](https://github.com/kopyolmao/Clumsy)**
 
 ### 4. ToplessPE
-**Protocol Analysis & Headless Client**
+> **Protocol analysis & headless client** · `Python` · `RakNet` · `Protocol Analysis`
 
-- **Overview:** Python scaffolding for a headless Minecraft: Pocket Edition client.
-- **Key Features:**
-  - RakNet negotiation and packet decoding/encoding
-  - Session bootstrap flow implementation
-  - Packet-capture analysis tools
-- **Stack:** `Python` · `RakNet` · `Protocol Analysis`
-- **[View Repository →](https://github.com/kopyolmao/ToplessPE)**
+Python scaffolding for a headless Minecraft: Pocket Edition client.
+
+- RakNet negotiation and packet decoding / encoding
+- Session bootstrap flow implementation
+- Packet-capture analysis tools
+
+**[View Repository →](https://github.com/kopyolmao/ToplessPE)**
 
 ### 5. Meedle
-**Android Application**
+> **Android application** · `Android` · `Release Management`
 
-- **Overview:** A distributed Android application with signed APK releases.
-- **Note:** Source repository is private; public repository hosts release artifacts.
-- **Stack:** `Android` · `Release Management`
-- **[View Releases →](https://github.com/kopyolmao/meedle-releases)**
+A distributed Android application with signed APK releases.
+
+- Source repository is private; public repository hosts release artifacts
+
+**[View Releases →](https://github.com/kopyolmao/meedle-releases)**
 
 ---
 
-## 📈 Currently
+## 🔭 Currently
 
-- [ ] Refining the **Salon Reservation & Management System**
-- [ ] Exploring AI-assisted workflows via **SkyCode** and **OpenCode**
-- [ ] Deepening expertise in **PHP**, **JavaScript**, **Python**, and **Java**
+- 🚧 Refining the **Salon Reservation & Management System** — polishing RBAC, payments, and email flows
+- 🧪 Exploring AI-assisted workflows via **SkyCode** and **OpenCode**
+- 📚 Deepening expertise in **PHP**, **JavaScript**, **Python**, and **Java**
 
 ---
 
@@ -197,16 +148,27 @@ I design and maintain robust software across web and Android platforms, prioriti
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-Contact-me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://canvasmod.pages.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kopyolmao)
+<!-- ⚠️ Replace with your real email -->
+[![Email](https://img.shields.io/badge/Email-Contact-me-7AE2CF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:your@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7AE2CF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://canvasmod.pages.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kopyolmao)
+
+</div>
+
+<!--
+## 🎵 Now Playing
+
+<div align="center">
+
+<img src="https://spotify-github-profile.vercel.app/api?username=YOUR_SPOTIFY_ID" alt="Spotify Now Playing" width="400" />
 
 </div>
 
 ---
+-->
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=13,26,30&height=80&section=footer" width="100%" />
 
-</div>   
+</div>

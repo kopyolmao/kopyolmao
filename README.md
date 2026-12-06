@@ -68,8 +68,6 @@ I also work below the application layer on protocol analysis and automation, whi
 
 </div>
 
-*Both are static hosted endpoints — no key, no Action. Remove either if you want a stricter engineering-only tone.*
-
 ---
 
 ## Featured Projects
@@ -186,7 +184,7 @@ A distributed Android application with signed release artifacts.
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-your@email.com-7AE2CF?style=flat-square&logo=gmail&logoColor=black)](mailto:your@email.com)
+[![Email](https://img.shields.io/badge/Email-notkopyo@protonmail.com-7AE2CF?style=flat-square&logo=gmail&logoColor=black)](mailto:notkopyo@protonmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-canvasmod.pages.dev-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://canvasmod.pages.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-@kopyolmao-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kopyolmao)
 

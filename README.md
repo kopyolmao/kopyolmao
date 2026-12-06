@@ -43,11 +43,6 @@ I also work below the application layer on protocol analysis and automation, whi
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kopyolmao&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=7AE2CF&icon_color=7AE2CF&text_color=FFFFFF" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kopyolmao&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AE2CF&text_color=FFFFFF" alt="Top Languages" width="48%" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=kopyolmao&hide_border=true&background=0D1117&ring=7AE2CF&fire=7AE2CF&currStreakLabel=7AE2CF&sideLabels=FFFFFF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" width="60%" />
 
 </div>

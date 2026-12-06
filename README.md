@@ -1,68 +1,100 @@
-# Kopyo
+# KOPYO
+**Full-Stack Developer**
 
-**Full-stack developer** based in Cebu, Philippines, focused on practical web applications, Android tools, and developer-facing software.
+*Specializing in practical web applications, Android utilities, and developer-facing tools.*
 
-[Portfolio](https://canvasmod.pages.dev) · [GitHub](https://github.com/kopyolmao)
+[🔗 Portfolio](https://canvasmod.pages.dev) | [💻 GitHub](https://github.com/kopyolmao)
 
 ---
 
-## About
+## 🎯 Professional Profile
 
-I build and maintain software across the web and Android, with an emphasis on clear architecture, reliable integrations, and tools that solve specific operational problems.
+I design and maintain robust software across web and Android platforms, prioritizing **clean architecture**, **reliable integrations**, and solutions to specific operational challenges. My work focuses on building tools that solve real-world problems with efficiency and precision.
 
-- **Web:** PHP and CodeIgniter 4 applications with MySQL/MariaDB, REST integrations, and role-based workflows.
-- **Mobile:** Kotlin/Android utilities, including VPN-based network simulation and AI-assisted development tooling.
-- **Systems and tooling:** Python and C projects spanning network protocol work, automation, and Minecraft server software.
-- **Integrations:** PayMongo payments, Gmail/Google APIs, and third-party service workflows.
+### Core Competencies
+* **Web Development:** PHP, CodeIgniter 4, MySQL/MariaDB, REST APIs, Role-Based Access Control (RBAC).
+* **Mobile Engineering:** Kotlin, Java, Android SDK, VpnService, AI-assisted tooling.
+* **Systems & Protocol:** Python, C, Network Protocol Analysis, Automation, Minecraft Server Software.
+* **Third-Party Integrations:** PayMongo (Payments), Gmail/Google APIs, Service Workflows.
 
-## Tech Stack
+---
 
-| Area | Technologies |
-| --- | --- |
-| Languages | PHP, JavaScript, Python, Java, Kotlin, C |
-| Web | CodeIgniter 4, MySQL/MariaDB, HTML, CSS, REST APIs |
-| Android | Kotlin, Java, Android SDK, Gradle |
-| Tooling | Git, Docker, Linux, Python tooling |
+## 🛠️ Technology Stack
 
-## Selected Projects
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | PHP, JavaScript, Python, Java, Kotlin, C |
+| **Web** | CodeIgniter 4, MySQL/MariaDB, HTML5, CSS3, REST APIs |
+| **Mobile** | Kotlin, Java, Android SDK, Gradle, Compose |
+| **DevOps & Tools** | Git, Docker, Linux, Python Tooling, CI/CD |
 
-### [Salon Reservation & Management System](https://github.com/kopyolmao/Salon-Reservation-System)
+---
 
-A CodeIgniter 4 application for salon scheduling and management. It covers role-based staff access, skill-aware appointments, time-off workflows, PayMongo deposits and refunds, and transactional email through the Gmail API.
+## 🚀 Featured Projects
 
-`PHP` · `CodeIgniter 4` · `MySQL` · `PayMongo`
+### 1. Salon Reservation & Management System
+**Full-Stack Web Application**
 
-### [SkyCode](https://github.com/kopyolmao/skycode)
+* **Overview:** A comprehensive CodeIgniter 4 solution for salon scheduling and operations.
+* **Key Features:**
+  * Role-based staff access and skill-aware appointment booking.
+  * Time-off management workflows.
+  * **Payment Integration:** PayMongo deposits and refunds.
+  * **Notifications:** Transactional email via Gmail API.
+* **Stack:** `PHP` · `CodeIgniter 4` · `MySQL` · `PayMongo`
+* **[View Repository](https://github.com/kopyolmao/Salon-Reservation-System)**
 
-An Android IDE fork of CodeAssist that integrates OpenCode as an in-app AI coding agent, alongside Kotlin/Java editing, Compose previews, and on-device APK builds.
+### 2. SkyCode
+**Android IDE & AI Assistant**
 
-`Kotlin` · `Android` · `OpenCode`
+* **Overview:** An Android IDE fork of CodeAssist integrating **OpenCode** as an in-app AI coding agent.
+* **Key Features:**
+  * Kotlin/Java editing with Compose previews.
+  * On-device APK builds.
+  * AI-assisted development workflows.
+* **Stack:** `Kotlin` · `Android` · `OpenCode`
+* **[View Repository](https://github.com/kopyolmao/skycode)**
 
-### [Clumsy](https://github.com/kopyolmao/Clumsy)
+### 3. Clumsy
+**Network Simulation Tool**
 
-An Android port of Clumsy for simulating adverse network conditions on-device. It provides a floating control interface and VPN-based packet loss, lag, throttling, reordering, duplication, and tampering modes.
+* **Overview:** An Android port of Clumsy for simulating adverse network conditions on-device.
+* **Key Features:**
+  * Floating control interface.
+  * VPN-based packet loss, lag, throttling, reordering, duplication, and tampering.
+* **Stack:** `Kotlin` · `Android` · `VpnService`
+* **[View Repository](https://github.com/kopyolmao/Clumsy)**
 
-`Kotlin` · `Android` · `VpnService`
+### 4. ToplessPE
+**Protocol Analysis & Headless Client**
 
-### [ToplessPE](https://github.com/kopyolmao/ToplessPE)
+* **Overview:** Python scaffolding for a headless Minecraft: Pocket Edition client.
+* **Key Features:**
+  * RakNet negotiation and packet decoding/encoding.
+  * Session bootstrap flow implementation.
+  * Packet-capture analysis tools.
+* **Stack:** `Python` · `RakNet` · `Protocol Analysis`
+* **[View Repository](https://github.com/kopyolmao/ToplessPE)**
 
-Python scaffolding for a headless Minecraft: Pocket Edition client. The project implements RakNet negotiation, packet decoding and encoding, session bootstrap flow, and packet-capture analysis.
+### 5. Meedle
+**Android Application**
 
-`Python` · `RakNet` · `Protocol analysis`
+* **Overview:** A distributed Android application with signed APK releases.
+* **Note:** Source repository is private; public repository hosts release artifacts.
+* **Stack:** `Android` · `Release Management`
+* **[View Releases](https://github.com/kopyolmao/meedle-releases)**
 
-### [Meedle](https://github.com/kopyolmao/meedle-releases)
+---
 
-An Android application distributed through signed APK releases. The source repository is private; the public repository hosts release artifacts.
+## 📈 Current Focus
 
-`Android` · `Releases`
+* **Active Development:** Refining the **Salon Reservation & Management System**.
+* **AI Integration:** Exploring AI-assisted development workflows via **SkyCode** and **OpenCode**.
+* **Skill Enhancement:** Deepening expertise in **PHP**, **JavaScript**, **Python**, and **Java**.
 
-## Currently
+---
 
-- Developing the Salon Reservation & Management System.
-- Exploring AI-assisted development workflows through SkyCode and OpenCode.
-- Continuing to strengthen my work in PHP, JavaScript, Python, and Java.
+## 📬 Connect
 
-## Connect
-
-- Portfolio: [canvasmod.pages.dev](https://canvasmod.pages.dev)
-- GitHub: [@kopyolmao](https://github.com/kopyolmao)
+* **Portfolio:** [canvasmod.pages.dev](https://canvasmod.pages.dev)
+* **GitHub:** [@kopyolmao](https://github.com/kopyolmao)   

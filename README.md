@@ -37,6 +37,88 @@ I also work below the application layer on protocol analysis and automation, whi
 
 ---
 
+## GitHub Analytics
+
+### Activity Graph
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kopyolmao&bg_color=0D1117&color=7AE2CF&line=7AE2CF&point=FFFFFF&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+
+*Last 31 days of contribution activity, rendered as an area chart.*[reference:0]
+
+### Stats, Languages & Streak
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=kopyolmao&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=7AE2CF&icon_color=7AE2CF&text_color=FFFFFF" alt="GitHub Stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kopyolmao&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AE2CF&text_color=FFFFFF" alt="Top Languages" width="48%" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=kopyolmao&hide_border=true&background=0D1117&ring=7AE2CF&fire=7AE2CF&currStreakLabel=7AE2CF&sideLabels=FFFFFF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" width="60%" />
+
+</div>
+
+*The stats card shows commits, PRs, issues, and stars; the streak card shows current and longest contribution streaks.[reference:1][reference:2]*
+
+### Trophies
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=kopyolmao&theme=onedark&no-frame=true&column=7&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)
+
+*Achievement badges for commits, stars, followers, and other categories. Replace the endpoint with any mirror from the project’s load-balancing list if the default is slow.[reference:3]*
+
+### Profile Summary Cards (optional)
+
+If you want a denser, single-image summary of repos, languages, and overall stats:
+
+```markdown
+[![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kopyolmao&theme=github_dark)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+```
+
+*This is a hosted service; if it is unavailable, use the [GitHub Action](https://github.com/vn7n24fzkq/github-profile-summary-cards) to generate the SVG inside your profile repo instead.*[reference:4]
+
+---
+
+## Coding Activity
+
+### WakaTime Weekly Graph
+
+<img src="https://github.com/kopyolmao/kopyolmao/blob/main/images/stat.svg" alt="WakaTime Activity" />
+
+*To enable this, add the `avinal/Profile-Readme-WakaTime` GitHub Action to your profile repository and store your `WAKATIME_API_KEY` as a repository secret. The action writes `images/stat.svg` and commits it on a schedule.*
+
+### Recent Activity Feed
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+*This block is populated by the `Readme-Workflows/recent-activity` GitHub Action. It reads your public events (pushes, issues, PRs) and rewrites the section between the comments on a schedule.[reference:6]*
+
+---
+
+## Developer Personality
+
+### Quote
+
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/PiyushSuthar/github-readme-quotes)
+
+*A rotating programming quote card. Themes include `dark`, `dracula`, `tokyonight`, and `github_dark`.[reference:7]*
+
+### Programming Joke
+
+[![Jokes Card](https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder)](https://github.com/ABSphreak/readme-jokes)
+
+*A lightweight joke card; the `hideBorder` parameter keeps it visually consistent with the other widgets.[reference:8]*
+
+### Spotify Now Playing (optional)
+
+```markdown
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_ID&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&bar_color=7AE2CF&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
+```
+
+*Requires Spotify Premium and a one-time OAuth setup. If you do not want a live music widget in a professional README, keep this section commented out until you are ready to deploy it.[reference:9]*
+
+---
+
 ## Featured Projects
 
 ### Salon Reservation & Management System
@@ -136,17 +218,6 @@ A distributed Android application with signed release artifacts.
     </td>
   </tr>
 </table>
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kopyolmao&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=7AE2CF&icon_color=7AE2CF&text_color=FFFFFF" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kopyolmao&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AE2CF&text_color=FFFFFF" alt="Top Languages" width="48%" />
-
-</div>
 
 ---
 

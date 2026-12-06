@@ -69,8 +69,6 @@ I also work below the application layer on protocol analysis and automation, whi
 
 </div>
 
-*`utcOffset=8` matches Philippines Time; adjust if you relocate.*
-
 ### Trophies
 
 <div align="center">

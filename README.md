@@ -58,25 +58,6 @@ I also work below the application layer on protocol analysis and automation, whi
 
 </div>
 
-### Trophies
-
-<div align="center">
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=kopyolmao&theme=onedark&no-frame=true&column=7&margin-w=8&margin-h=8)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## Recent Activity
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
-*Auto-updated by the `Readme-Workflows/recent-activity` Action using the repository's built-in `GITHUB_TOKEN` — no secret required.*
-
----
-
 ## Contribution Snake
 
 <p align="center">

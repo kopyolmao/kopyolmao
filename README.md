@@ -4,7 +4,7 @@
 
 # Kopyo
 
-**Full-Stack Developer — Web Platforms & Android Engineering**
+**Full-Stack Developer -Web Platforms & Android Engineering**
 
 Building maintainable software across web and Android, with an emphasis on clean architecture, reliable integrations, and operational tooling.
 
@@ -20,7 +20,7 @@ Building maintainable software across web and Android, with an emphasis on clean
 
 ## About
 
-I design and maintain production software across two domains: **web platforms** built on PHP and CodeIgniter, and **Android applications** in Kotlin and Java. My work centers on clean architecture, dependable third-party integrations, and tooling that solves specific operational problems — from role-based access control to on-device network simulation.
+I design and maintain production software across two domains: **web platforms** built on PHP and CodeIgniter, and **Android applications** in Kotlin and Java. My work centers on clean architecture, dependable third-party integrations, and tooling that solves specific operational problems -from role-based access control to on-device network simulation.
 
 I also work below the application layer on protocol analysis and automation, which informs how I design the systems above it.
 
@@ -174,7 +174,7 @@ A distributed Android application with signed release artifacts.
 
 ## Current Focus
 
-- Refining the Salon Reservation & Management System — access control, payment flows, and email reliability
+- Refining the Salon Reservation & Management System -access control, payment flows, and email reliability
 - Evaluating AI-assisted development workflows through SkyCode and OpenCode
 - Strengthening depth in PHP, JavaScript, Python, and Java
 

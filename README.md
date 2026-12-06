@@ -39,12 +39,6 @@ I also work below the application layer on protocol analysis and automation, whi
 
 ## GitHub Analytics
 
-### Activity Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kopyolmao&bg_color=0D1117&color=7AE2CF&line=7AE2CF&point=FFFFFF&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
-
-*Last 31 days of contribution activity, rendered as an area chart.*
-
 ### Stats, Languages & Streak
 
 <div align="center">
